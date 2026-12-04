@@ -1,4 +1,4 @@
-# SENTINEL investigator assistant
+# PayV investigator assistant
 
 An API that explains why a payment looks risky. An investigator sends a `transaction_id` to
 `POST /explain`. The service collects the facts about that payment from **three databases**, gives
@@ -12,7 +12,7 @@ flowchart LR
     INV(["🕵️ Investigator"])
     OUT(["📄 JSON answer<br/>risk_summary · reason_codes<br/>recommended_action · sources"])
 
-    subgraph SVC["⚙️ SENTINEL API · FastAPI"]
+    subgraph SVC["⚙️ PayV investigator API · FastAPI"]
         EXPLAIN["POST /explain<br/><i>api/main.py</i>"]
         CTX["build_context()<br/><i>api/context.py</i>"]
         ASK["ask_llm()<br/><i>api/llm.py</i>"]
@@ -26,7 +26,7 @@ flowchart LR
     end
 
     EMB["🧮 Gemini Embedding 2<br/>text → 3,072 numbers"]
-    LLM["🤖 gpt-6.1-sol<br/>via EURI gateway"]
+    LLM["🤖 gpt-6.1-sol"]
 
     INV -->|"transaction_id"| EXPLAIN
     EXPLAIN --> CTX
