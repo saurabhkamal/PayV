@@ -32,3 +32,9 @@ pipeline/cache/
 vectors/cache/
 
 vector_internals/cache/
+
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*

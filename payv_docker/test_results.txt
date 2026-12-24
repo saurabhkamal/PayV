@@ -1,0 +1,17 @@
+health: {'status': 'ok'}
+
+clean
+   risk_score   : 0
+   risk_level   : low
+   reason_codes : none
+
+risky_1 (new device, night, big amount)
+   risk_score   : 0.65
+   risk_level   : review
+   reason_codes : R01_NEW_DEVICE, R03_ODD_HOUR, R05_AMOUNT_SPIKE
+
+risky_2 (far away, failures, new account)
+   risk_score   : 0.55
+   risk_level   : medium
+   reason_codes : R02_GEO_MISMATCH, R04_FAILED_ATTEMPTS, R06_NEW_ACCOUNT
+
