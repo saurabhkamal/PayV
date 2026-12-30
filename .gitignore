@@ -24,6 +24,7 @@ Neo4j-*.txt
 mongo/script.md
 graph/script.md
 api/script.md
+payv_docker/script.md
 Project_Client_Requirement_Document.docx
 
 # Local data cache for the feature pipeline
@@ -38,3 +39,4 @@ vector_internals/cache/
 .terraform/
 *.tfstate
 *.tfstate.*
+tfplan
